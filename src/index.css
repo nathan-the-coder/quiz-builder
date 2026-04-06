@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #457057;
+  --color-primary-light: #5a8a70;
+  --color-primary-dark: #365843;
+}
+
+.swal2-confirm {
+  background-color: #457057 !important;
+}
+
+.swal2-confirm:hover {
+  background-color: #365843 !important;
+}

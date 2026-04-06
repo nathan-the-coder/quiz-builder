@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Builder - Presentation</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/theme/white.css">
+  <style>
+    .reveal {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+    .reveal h1, .reveal h2, .reveal h3 {
+      color: #1e293b;
+      font-weight: 600;
+    }
+    .reveal .slides section {
+      text-align: left;
+    }
+    .reveal .slides section.center {
+      text-align: center;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .feature-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .feature-card h4 {
+      color: #334155;
+      margin-bottom: 8px;
+      font-size: 1.1em;
+    }
+    .feature-card p {
+      color: #64748b;
+      font-size: 0.8em;
+      margin: 0;
+    }
+    .tech-stack {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+    .tech-badge {
+      background: #1e293b;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 0.8em;
+    }
+    .flow-diagram {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+    .flow-box {
+      background: #f8fafc;
+      border: 2px solid #1e293b;
+      border-radius: 10px;
+      padding: 15px 25px;
+      font-weight: 500;
+    }
+    .flow-arrow {
+      font-size: 1.5em;
+      color: #1e293b;
+    }
+    .code-snippet {
+      background: #1e293b;
+      color: #e2e8f0;
+      padding: 15px 20px;
+      border-radius: 8px;
+      font-size: 0.6em;
+      font-family: 'Consolas', monospace;
+      overflow-x: auto;
+    }
+    ul {
+      margin-left: 0;
+      padding-left: 1.5em;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <!-- Title Slide -->
+      <section class="center">
+        <div style="background: #1e293b; width: 80px; height: 80px; border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px;">
+          <svg width="40" height="40" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="2">
+            <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+          </svg>
+        </div>
+        <h1>Quiz Builder</h1>
+        <p style="color: #64748b; font-size: 1.2em;">A modern quiz management platform</p>
+        <p style="color: #94a3b8; font-size: 0.8em; margin-top: 40px;">Built with React, Firebase & Tailwind CSS</p>
+      </section>
+
+      <!-- What is Quiz Builder -->
+      <section>
+        <h2>What is Quiz Builder?</h2>
+        <p style="color: #64748b;">A web application that allows teachers to create and manage quizzes, while students can take them online.</p>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>For Teachers</h4>
+            <p>Create, edit, publish and manage quizzes with ease</p>
+          </div>
+          <div class="feature-card">
+            <h4>For Students</h4>
+            <p>Browse available quizzes and take them at their own pace</p>
+          </div>
+          <div class="feature-card">
+            <h4>Multiple Question Types</h4>
+            <p>Multiple choice, true/false, and short answer questions</p>
+          </div>
+          <div class="feature-card">
+            <h4>Instant Results</h4>
+            <p>Students get immediate feedback on their quiz scores</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section>
+        <h2>How It Works</h2>
+        <div class="flow-diagram">
+          <div class="flow-box">Sign Up/Login</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-box">Choose Role</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-box">Teacher: Create Quiz</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-box">Student: Take Quiz</div>
+        </div>
+      </section>
+
+      <!-- User Roles -->
+      <section>
+        <h2>User Roles</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>👩‍🏫 Teacher</h4>
+            <ul>
+              <li>Register and login</li>
+              <li>Create new quizzes</li>
+              <li>Add questions (MCQ, T/F, Short)</li>
+              <li>Publish/unpublish quizzes</li>
+              <li>Delete quizzes</li>
+            </ul>
+          </div>
+          <div class="feature-card">
+            <h4>👨‍🎓 Student</h4>
+            <ul>
+              <li>Register and login</li>
+              <li>View published quizzes</li>
+              <li>Start and complete quizzes</li>
+              <li>View scores instantly</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack -->
+      <section class="center">
+        <h2>Technology Stack</h2>
+        <div class="tech-stack">
+          <div class="tech-badge">React 19</div>
+          <div class="tech-badge">TypeScript</div>
+          <div class="tech-badge">Tailwind CSS</div>
+          <div class="tech-badge">Firebase Auth</div>
+          <div class="tech-badge">Firestore DB</div>
+          <div class="tech-badge">Vite</div>
+        </div>
+      </section>
+
+      <!-- Key Features -->
+      <section>
+        <h2>Key Features</h2>
+        <ul>
+          <li><strong>Role-based Authentication</strong> - Separate flows for teachers and students</li>
+          <li><strong>Real-time Database</strong> - Quizzes sync instantly across all users</li>
+          <li><strong>Quiz Builder</strong> - Intuitive interface to create questions</li>
+          <li><strong>Progress Tracking</strong> - Visual progress bar during quizzes</li>
+          <li><strong>Instant Scoring</strong> - Students see results immediately after submission</li>
+          <li><strong>Draft/Published States</strong> - Teachers can save drafts before publishing</li>
+        </ul>
+      </section>
+
+      <!-- Data Model -->
+      <section>
+        <h2>Data Structure</h2>
+        <div class="code-snippet">
+<pre>// Users Collection
+{
+  uid: string,
+  email: string,
+  displayName: string,
+  role: "teacher" | "student",
+  createdAt: timestamp
+}
+
+// Quizzes Collection
+{
+  id: string,
+  title: string,
+  description: string,
+  teacherId: string,
+  questions: Question[],
+  published: boolean,
+  createdAt: timestamp
+}
+
+// Question
+{
+  id: string,
+  text: string,
+  type: "multiple-choice" | "true-false" | "short-answer",
+  options: string[],
+  correctAnswer: string,
+  points: number
+}</pre>
+        </div>
+      </section>
+
+      <!-- Demo Flow -->
+      <section>
+        <h2>Application Flow</h2>
+        <ol>
+          <li><strong>Landing</strong> - User sees login/signup page with role selection</li>
+          <li><strong>Registration</strong> - User creates account as Teacher or Student</li>
+          <li><strong>Teacher Dashboard</strong> - View/create/manage quizzes</li>
+          <li><strong>Quiz Creation</strong> - Add title, description, and questions</li>
+          <li><strong>Student Dashboard</strong> - Browse available quizzes</li>
+          <li><strong>Taking Quiz</strong> - Answer questions and submit</li>
+          <li><strong>Results</strong> - View score and feedback</li>
+        </ol>
+      </section>
+
+      <!-- Security Rules -->
+      <section>
+        <h2>Security Rules</h2>
+        <div class="code-snippet">
+<pre>// Firestore Security Rules
+- Users can read all users, write own profile
+- Teachers can create quizzes, edit/delete own quizzes
+- Students can read published quizzes
+- Anyone authenticated can attempt quizzes
+- Attempts are recorded for each student</pre>
+        </div>
+      </section>
+
+      <!-- Future Enhancements -->
+      <section>
+        <h2>Future Enhancements</h2>
+        <ul>
+          <li>Quiz categories and filtering</li>
+          <li>Time limits for quizzes</li>
+          <li>Randomize question order</li>
+          <li>Analytics dashboard for teachers</li>
+          <li>Student progress tracking over time</li>
+          <li>Share quizzes via links</li>
+          <li>Export quiz results to CSV</li>
+        </ul>
+      </section>
+
+      <!-- Thank You -->
+      <section class="center">
+        <h1>Thank You!</h1>
+        <p style="color: #64748b; margin-top: 20px;">Questions?</p>
+        <div style="margin-top: 50px;">
+          <p style="color: #94a3b8; font-size: 0.8em;">Run the app: <code style="background: #f1f5f9; padding: 4px 8px; border-radius: 4px;">pnpm dev</code></p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'slide',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      center: false,
+      width: 1200,
+      height: 700,
+    });
+  </script>
+</body>
+</html>
